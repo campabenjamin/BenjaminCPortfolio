@@ -1,0 +1,190 @@
+/* ================================
+   Modern Theme Variables
+================================ */
+:root {
+  --bg: #0f0f10;
+  --text: #e8e8e8;
+  --accent: #4cc9f0;          /* Neon blue */
+  --accent-hover: #3aaed4;
+  --linkedin: #0a66c2;
+  --linkedin-hover: #084a92;
+  --card-bg: #1a1a1b;
+  --muted: #9a9a9a;
+  --radius: 10px;
+  --transition: 0.25s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ================================
+   Header
+================================ */
+header {
+  background: var(--card-bg);
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 1px solid #252525;
+  animation: fadeDown 0.6s ease;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin-top: 5px;
+}
+
+/* ================================
+   Main Layout
+================================ */
+main {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 20px;
+  animation: fadeUp 0.6s ease;
+}
+
+h2 {
+  color: var(--accent);
+  margin-bottom: 15px;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+
+/* ================================
+   Buttons (Resume + LinkedIn)
+================================ */
+.button-group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.resume-btn,
+.linkedin-btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+  font-size: 1rem;
+}
+
+/* Resume Button */
+.resume-btn {
+  background: var(--accent);
+  color: #000;
+  box-shadow: 0 0 10px rgba(76, 201, 240, 0.3);
+}
+
+.resume-btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 0 18px rgba(76, 201, 240, 0.5);
+}
+
+/* LinkedIn Button */
+.linkedin-btn {
+  background: var(--linkedin);
+  color: white;
+  box-shadow: 0 0 10px rgba(10, 102, 194, 0.3);
+}
+
+.linkedin-btn:hover {
+  background: var(--linkedin-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 0 18px rgba(10, 102, 194, 0.5);
+}
+
+/* ================================
+   Assignments List
+================================ */
+.assignments ul {
+  list-style: none;
+  padding: 0;
+}
+
+.assignments li {
+  margin: 12px 0;
+  background: var(--card-bg);
+  padding: 18px;
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+
+.assignments li:hover {
+  transform: translateX(6px);
+  background: #222;
+}
+
+.assignments a {
+  color: var(--accent);
+  font-size: 1.15rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.assignments a:hover {
+  text-decoration: underline;
+}
+
+.coming-soon {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ================================
+   Footer
+================================ */
+footer {
+  text-align: center;
+  background: var(--card-bg);
+  padding: 22px;
+  margin-top: 60px;
+  color: var(--muted);
+  border-top: 1px solid #252525;
+  animation: fadeUp 0.6s ease;
+  font-size: 0.95rem;
+}
+
+/* ================================
+   Animations
+================================ */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
